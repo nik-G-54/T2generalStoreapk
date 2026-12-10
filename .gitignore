@@ -5,6 +5,7 @@ node_modules/
 
 # Expo
 .expo/
+.expo-verify/
 dist/
 web-build/
 expo-env.d.ts
@@ -17,23 +18,37 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+*.apk
+*.aab
+*.ipa
 
 # Metro
 .metro-health-check*
 
-# debug
+# debug & logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
+*.tmp
+*.bak
 
-# macOS
+# OS & editor junk
 .DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+
+# security & env files
 *.pem
+.env
+.env.*
+!.env.example
 
-# local env files
-.env*.local
-
-# typescript
+# testing & typescript
+coverage/
 *.tsbuildinfo
 
 # generated native folders
